@@ -123,8 +123,7 @@ class SetsController extends Controller
 
     public function uploaded()
     {
-//        $user = Auth::user();
-//        $sets = $user->legosets;
+
         $sets = Auth::user()->legosets;
         return view('sets.uploaded', compact('sets'));
     }
